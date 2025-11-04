@@ -1,0 +1,48 @@
+/* Palette: Cream (#FAF3E0) dan Soft Orange (#FFC480) */
+
+body {
+    background-color: #FAF3E0; /* Cream background */
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #FFC480 !important; /* Soft Orange Navbar */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand, .nav-link {
+    color: #333333 !important; /* Dark text for contrast */
+    font-weight: bold;
+}
+
+.nav-link.active {
+    border-bottom: 2px solid #E67E22; /* Slightly darker orange underline */
+}
+
+.container {
+    max-width: 800px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background-color: #E67E22; /* Soft Orange slightly darker for button */
+    border-color: #E67E22;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #D35400; /* Darker orange on hover */
+    border-color: #D35400;
+}
+
+/* Style tambahan untuk tabel */
+.table th {
+    background-color: #FFC480; /* Soft Orange table header */
+    color: #333333;
+}
